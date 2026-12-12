@@ -15,15 +15,15 @@
 
 ## Downloads
 
-Pick your loader and Minecraft version, then grab the matching file from its release.
+Choose your loader and Minecraft version below.
 
-| Edition | Release | Minecraft versions |
+| Edition | Download | Minecraft versions |
 | --- | --- | --- |
-| **Fabric** | [Download 2.0.2](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-fabric) | 1.20.1, 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
-| **Forge** | [Download 2.0.2](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-forge) | 1.20.1, 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
-| **NeoForge** | [Download 2.0.2](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-neoforge) | 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
+| **Fabric** | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pirate-token-mod) | 1.20.1, 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
+| **Forge** | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pirate-token-mod) | 1.20.1, 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
+| **NeoForge** | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/pirate-token-mod) | 1.21.1, 1.21.4, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2, 26.3, 26.4 |
 | **Paper** | [Download 2.0.2](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-paper) | 1.21.1, 1.21.4, 1.21.11, 26.1.1, 26.1.2, 26.2, 26.3 |
-| **Optional resource pack** | [Download ZIP](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-resource-pack) | 26.3 |
+| **Optional resource pack** | [Choose your ZIP](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-resource-pack) | 1.21.1, 1.21.4, 1.21.11, 26.1.1, 26.1.2, 26.2, 26.3 |
 
 ## Getting started
 
@@ -35,9 +35,9 @@ Open **Pirate Token → World Rewards** to adjust reward items, drop chances, an
 
 ## Optional resource pack
 
-The [Minecraft 26.3 resource pack](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-resource-pack) adds the animated discovery emblem, Pirate Token artwork, and a discovery sound. Drop `PirateToken-26.3-Optional-Animated.zip` into `resourcepacks/` and enable it from Minecraft's **Resource Packs** menu.
+The [optional resource packs](https://github.com/AllanStrat/PirateTokenReleases/releases/tag/v2.0.2-resource-pack) add the animated discovery emblem, Pirate Token artwork, and a discovery sound. Download the ZIP that matches your Minecraft version, drop it into `resourcepacks/`, and enable it from Minecraft's **Resource Packs** menu.
 
-Paper server owners can offer the pack to players using `resource-pack.url` and `resource-pack.sha1` in Pirate Token's config. The release includes the SHA-1 value.
+Paper server owners can offer the pack to players using `resource-pack.url` and `resource-pack.sha1` in Pirate Token's config. Use the SHA-1 listed for that ZIP filename in `SHA1SUM.txt`.
 
 ## License and credits
 
